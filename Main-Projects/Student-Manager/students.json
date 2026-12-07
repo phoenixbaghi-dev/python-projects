@@ -8,5 +8,10 @@
         "name": "adel",
         "age": 13,
         "grade": 18
+    },
+    {
+        "name": "alex",
+        "age": 16,
+        "grade": 11
     }
 ]
