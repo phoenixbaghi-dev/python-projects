@@ -42,16 +42,17 @@
 # print(second_largest)
 
 
-numbers = [10, 25, 25, 18, 7, 30, 30, 12]
-largest = None
-second_largest = None
-for number in numbers:
-    if largest is None:
-        largest = number
-    elif number > largest:
-        second_largest = largest
-        largest = number
-    elif number < largest and (second_largest is None or number > second_largest):
-        second_largest = number
-print(largest)
-print(second_largest)
+# numbers = [10, 25, 25, 18, 7, 30, 30, 12]
+# largest = None
+# second_largest = None
+# for number in numbers:
+#     if largest is None:
+#         largest = number
+#     elif number > largest:
+#         second_largest = largest
+#         largest = number
+#     elif number < largest and (second_largest is None or number > second_largest):
+#         second_largest = number
+# print(largest)
+# print(second_largest)
+
