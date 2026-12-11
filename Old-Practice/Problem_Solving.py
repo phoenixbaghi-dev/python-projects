@@ -56,3 +56,20 @@
 # print(largest)
 # print(second_largest)
 
+<<<<<<< HEAD
+=======
+
+numbers = [12, 5, 8, 5, 2, 15, 2]
+smallest = None 
+second_smallest = None
+for number in numbers:
+    if smallest is None:
+        smallest = number
+    elif number < smallest:
+        second_smallest = smallest
+        smallest = number
+    elif number > smallest and (second_smallest is None or number < second_smallest):
+        second_smallest = number
+print(smallest)
+print(second_smallest)
+>>>>>>> 66ef3c254767555a1670e8a684549c6172a56b76
