@@ -423,14 +423,103 @@
 #             print(number)
 
 
-numbers = [4, 2, 7, 2, 4, 9, 7, 5]
-dic = {}
-for number in numbers:
-    if number in dic:
-        dic[number] += 1
+# numbers = [4, 2, 7, 2, 4, 9, 7, 5]
+# dic = {}
+# for number in numbers:
+#     if number in dic:
+#         dic[number] += 1
+#     else:
+#         dic[number] = 1
+# for number in numbers:
+#     if dic[number] == 1:
+#        print(number)
+#        break
+
+
+# numbers = [4, 7, 2, 4, 9, 7, 5, 2, 8]
+# dic = {}
+# list2 = []
+# for number in numbers:
+#     if number in dic:
+#         dic[number] += 1
+#     else :
+#         dic[number] = 1 
+# for number in dic:
+#     if dic[number] == 1:
+#         list2.append(number)
+# print(list2)
+
+
+# numbers = [3, 5, 3, 8, 5, 9, 2, 8, 7]
+# common = []
+# for number in numbers:
+#     if number in common:
+#         pass
+#     else:
+#         common.append(number)
+
+# print(common)
+
+
+# list1 = [4, 7, 2, 9, 5, 7, 3]
+# list2 = [8, 2, 7, 6, 4, 2, 9]
+# common = []
+# for number in list1:
+#     found = False
+#     for number2 in list2:
+#         if number == number2:
+#             for numbers in common:
+#                 if number == numbers:
+#                     found = True
+#             if found == False:
+#                 common.append(number)
+#                 break
+# print(common)
+
+
+# list1 = [2, 4, 2, 7, 4, 2, 9]
+# list2 = [2, 7, 7, 4, 9, 9, 2]
+# dic1 = {}
+# dic2 = {}
+# common = []
+# for number1 in list1:
+#     if number1 in dic1:
+#         dic1[number1] += 1
+#     else:
+#         dic1[number1] =1
+# for number2 in list2:
+#     if number2 in dic2:
+#         dic2[number2] += 1
+#     else:
+#         dic2[number2] = 1
+# for number in list1:
+#     if number in dic2:
+#         if dic1[number] != dic2[number]:
+#             if number not in common:
+#                 common.append(number)
+# print(common)
+
+
+list1 = [4, 2, 7, 2, 9, 4, 2, 5]
+list2 = [8, 2, 4, 2, 7, 9, 2, 4]
+dic1 = {}
+dic2 = {}
+highest_count = 0
+most_common = None
+for number1 in list1:
+    if number1 in dic1:
+        dic1[number1] += 1
     else:
-        dic[number] = 1
-for number in numbers:
-    if dic[number] == 1:
-       print(number)
-       break
+        dic1[number1] = 1
+for number2 in list2:
+    if number2 in dic2:
+        dic2[number2] += 1
+    else:
+        dic2[number2] = 1
+for number in list1:
+    if number in dic2:
+        if dic1[number] == dic2[number]:
+            if dic1[number] > highest_count:
+                highest_count = dic1[number]
+                most_common = number
+print(most_common)
